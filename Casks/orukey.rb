@@ -1,6 +1,6 @@
 cask "orukey" do
-  version "1.0.0"
-  sha256 "4a9d304302d1dc00cfb840c49ef0e6dfca5213162b4ef8a0fe2739c5bda86744"
+  version "1.0.1"
+  sha256 "0c0a6519539d265a66205ccb4149d0b647a09eb2a845b4fdc1db198c93cef560"
 
   url "https://github.com/AshikNesin/orukey/releases/download/v#{version}/OruKey-#{version}.zip"
   name "OruKey"
