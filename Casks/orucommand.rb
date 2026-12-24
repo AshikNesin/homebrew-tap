@@ -1,6 +1,6 @@
 cask "orucommand" do
-  version "0.0.1"
-  sha256 "03db99d980013a75c43c290f5da89cabf5cac87d7b15c0789f69c1fb250c2e96"
+  version "0.0.2"
+  sha256 "04da16f68c5e40e32561e5fd373ff1096e8b31db72b02a48910be285246dd437"
 
   url "https://github.com/AshikNesin/orucommand/releases/download/v#{version}/OruCommand-#{version}.zip"
   name "OruCommand"
