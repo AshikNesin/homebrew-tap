@@ -7,7 +7,7 @@ cask "orukey" do
   desc "Turn Caps Lock into a Hyper key"
   homepage "https://github.com/AshikNesin/orukey"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "OruKey.app"
 
