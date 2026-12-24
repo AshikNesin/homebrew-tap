@@ -1,0 +1,9 @@
+# AshikNesin Homebrew Tap
+
+Homebrew casks for apps by Ashik Nesin / Nesin Technologies LLP.
+
+## OruKey
+
+```sh
+brew install --cask ashiknesin/tap/orukey
+```
