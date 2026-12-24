@@ -1,6 +1,6 @@
 cask "orubar" do
-  version "1.0.0"
-  sha256 "6da66213e68f83d9a8e1447e450aa2de75b1e985b24bf6b31e659fa2dfbdc278"
+  version "1.0.1"
+  sha256 "988739ee2e2d267749354c2f2f5ec0034fe54554b11b47b3ec12f0080b7024c6"
 
   url "https://github.com/AshikNesin/orubar/releases/download/v#{version}/OruBar-#{version}.zip"
   name "OruBar"
