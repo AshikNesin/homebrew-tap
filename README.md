@@ -13,3 +13,9 @@ brew install --cask AshikNesin/tap/orukey
 ```sh
 brew install --cask AshikNesin/tap/orubar
 ```
+
+## OruCommand
+
+```sh
+brew install --cask AshikNesin/tap/orucommand
+```
